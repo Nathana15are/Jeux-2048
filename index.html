@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2048 Ultra Deluxe++ v9.1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="header">
+    <h1>2048 Ultra Deluxe++ v9.1</h1>
+    <div class="stats">
+      <div class="likes">❤️ Likes global: <span id="likes">100</span></div>
+      <div class="games">🎲 Parties jouées: <span id="games">200</span></div>
+    </div>
+    <div class="selectors">
+      <label for="mode">Mode:</label>
+      <select id="mode">
+        <option value="classic">Classique 4x4</option>
+        <option value="infinite">Infini 4x4</option>
+        <option value="hardcore">Hardcore 5x5</option>
+        <option value="xxl">XXL 6x6</option>
+      </select>
+
+      <label for="theme">Thème:</label>
+      <select id="theme">
+        <option value="flashy">Flashy</option>
+        <option value="dark">Sombre</option>
+        <option value="pastel">Pastel</option>
+      </select>
+    </div>
+  </div>
+
+  <div id="game-container">
+    <div id="grid"></div>
+  </div>
+
+  <div class="controls">
+    <button onclick="likeGame()">👍 Like</button>
+    <button onclick="restartGame()">🔄 Rejouer</button>
+    <button onclick="shareScore()">📤 Partager score</button>
+  </div>
+
+  <div class="leaderboard">
+    <h2>🏆 Leaderboard</h2>
+    <ul id="leaderboard-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
